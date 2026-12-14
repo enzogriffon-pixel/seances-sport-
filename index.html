@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mes 6 séances</title>
-<meta name="claude:search" content="Page d’accueil d’un dossier de six séances d’activité physique à Besançon : une carte par séance (parc, parcours de santé, forêts, salle de sport, street workout) menant à sa fiche détaillée.">
+<meta name="claude:search" content="Page d’accueil d’un dossier de six séances d’activité physique à Besançon : une mosaïque des séances, un mode d’emploi en trois étapes et une carte par séance (parc, parcours de santé, forêts, salle de sport, street workout) menant à sa fiche détaillée.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -185,6 +185,25 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
 .sec li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 46px;position:relative;font-size:15px}
 .sec li::before{content:"!";position:absolute;left:12px;top:12px;width:24px;height:24px;border-radius:7px;background:var(--d);color:#fff;font:900 14px/24px Archivo;text-align:center}
 @media(max-width:760px){#lieu .lg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(40px,6.4vw,78px)}
+.hero h1 span{font-size:.62em;margin-top:.12em}
+#sommaire{padding:44px 0 20px}
+.sm{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:22px}
+.sm a{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);transition:transform .15s,box-shadow .15s}
+.sm a:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0002}
+.sm .th{position:relative;aspect-ratio:4/3;background:var(--soft);overflow:hidden}
+.sm .th img{width:100%;height:100%;object-fit:cover;display:block}
+.sm .th i{position:absolute;left:8px;top:8px;font:900 15px Archivo;font-style:normal;background:var(--blue);color:#fff;border-radius:8px;min-width:30px;height:30px;display:grid;place-items:center;padding:0 6px}
+.sm .th.nv{display:grid;place-items:center;color:var(--mute);font-size:13px}
+.sm b{font:800 15px/1.2 Archivo;padding:10px 12px 2px}
+.sm span{font-size:12px;color:var(--mute);padding:0 12px 12px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.pn a{display:block;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.pn a:hover{background:var(--soft)}
+.pn span{display:block;font:800 12px Archivo;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.pn b{font:800 20px Archivo}
+.pn .nx{text-align:right;grid-column:2}
+#suite{padding:40px 0;background:var(--soft)}
 .vid .fr.wide{width:100%}.vid .fr.wide video{aspect-ratio:16/9}
 .at.warm{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
 .bd .mus .tg{background:var(--blue);color:#fff}
@@ -203,49 +222,77 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
 .route.img{padding:0;overflow:hidden;background:#0d0f14;min-height:0;display:block}.route.img img{display:block;width:100%;max-height:560px;object-fit:contain}
 @media(max-width:820px){.at.warm{grid-template-columns:minmax(0,1fr)}.cg{grid-template-columns:minmax(0,1fr)}}
 
-.hh{background:var(--blue);color:#fff;padding:60px 0 50px}
-.hh h1{font-size:clamp(48px,8vw,92px)}.hh h1 span{color:#d8cfbf}
-.hh p{color:#d9e0e7;font-size:18px;max-width:60ch}
+.hh{background:var(--blue);color:#fff;padding:56px 0 64px;overflow:hidden}
+.hh .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hh h1{font-size:clamp(48px,7.5vw,92px)}.hh h1 span{color:#d8cfbf}
+.hh p{color:#d9e0e7;font-size:18px;max-width:52ch}
 .hh .k{background:#d8cfbf;color:#1c1f24}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:-30px}
+.hst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;border-top:1px solid #ffffff44;padding-top:18px;margin-top:24px;max-width:560px}
+.hst b{display:block;font:900 clamp(30px,4.4vw,44px)/1 Archivo}.hst span{font-size:13px;color:#b9c4cf}
+.mos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;transform:rotate(-2deg)}
+.mos a{position:relative;display:block;aspect-ratio:3/4;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px #0005;border:3px solid #ffffff22}
+.mos a:nth-child(even){transform:translateY(22px)}
+.mos img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.mos a:hover img{transform:scale(1.05)}
+.mos i{position:absolute;left:8px;bottom:8px;font:900 22px Archivo;font-style:normal;color:#fff;text-shadow:0 2px 10px #000a}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.how div{border:1px solid var(--line);border-radius:18px;padding:18px 20px;background:var(--bg)}
+.how b{display:flex;align-items:center;gap:10px;font:800 19px Archivo}
+.how b i{font-style:normal;width:32px;height:32px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:15px;flex:none}
+.how p{margin:8px 0 0;color:var(--mute);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:22px}
 .card{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #0002}
-.card .top{position:relative;height:170px;background:var(--soft);display:flex;align-items:flex-end;padding:16px;overflow:hidden}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px #0002}
+.card .top{position:relative;height:190px;background:var(--soft);overflow:hidden}
 .card .top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.card .top b{position:relative;font:900 64px/0.8 Archivo;color:var(--blueT)}
-.card .top img+b{color:#fff;text-shadow:0 2px 12px #0008}
-.card .st2{position:absolute;top:14px;right:14px;font:700 12px "DM Sans";border-radius:6px;padding:3px 8px;background:#d8cfbf;color:#1c1f24}
-.card .st2.ok{background:var(--f);color:#fff}
+.card .top::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#0009)}
+.card .top b{position:absolute;left:18px;bottom:12px;z-index:1;font:900 58px/0.8 Archivo;color:#fff}
+.card .top em{position:absolute;right:14px;bottom:14px;z-index:1;font:700 12px "DM Sans";font-style:normal;border-radius:6px;padding:4px 9px;background:#ffffffe6;color:#1c1f24}
 .card .bd2{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card .ty{font:800 12px Archivo;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
 .card h3{font-size:26px}
 .card p{margin:0;color:var(--mute);font-size:15px}
-.card .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:14px}
 .card .meta span{background:var(--soft);border-radius:6px;padding:3px 10px;font-size:13px;font-weight:700}
-.card .op{font-weight:700;color:var(--blueT);margin-top:10px}
-.gl{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.gl div{border:1px solid var(--line);border-radius:14px;padding:12px 16px}
-.gl b{font:800 18px Archivo}.gl span{display:block;color:var(--mute);font-size:14px}
+.card .op{font-weight:700;color:var(--blueT);margin-top:12px}
+@media(max-width:860px){.hh .w{grid-template-columns:minmax(0,1fr)}.mos{transform:none;max-width:520px}.how{grid-template-columns:minmax(0,1fr)}.hst{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
-<section class="hh" style="padding-bottom:80px"><div class="w">
-  <p class="k">Dossier de séances · Besançon</p>
-  <h1>Mes 6 <span>séances</span></h1>
-  <p>Six séances d’activité physique dans six lieux de Besançon : parc, parcours de santé, forêts, salle de sport et aire de street workout. Chaque séance a ses ateliers filmés, ses critères de réalisation, 3 niveaux et un chrono intégré.</p>
+<section class="hh"><div class="w">
+  <div>
+    <p class="k">Dossier de séances · Besançon</p>
+    <h1>Mes 6 <span>séances</span></h1>
+    <p>Six séances d’activité physique dans six lieux de Besançon : parc, parcours de santé, forêts, salle de sport et aire de street workout. Chaque atelier est filmé, expliqué et chronométré.</p>
+    <div class="hst"><div><b>6</b><span>séances</span></div><div><b>53</b><span>ateliers</span></div><div><b>95</b><span>vidéos</span></div><div><b>6</b><span>lieux</span></div></div>
+  </div>
+  <div class="mos"><a href="seance-1-parc-micaud.html" aria-label="Séance 1 : Parc Micaud"><img src="videos/micaud/compilation.jpg" alt=""><i>1</i></a><a href="seance-2-parcours-sante.html" aria-label="Séance 2 : Parcours de santé"><img src="videos/parcours/compilation.jpg" alt=""><i>2</i></a><a href="seance-3-nature-adaptee.html" aria-label="Séance 3 : Séance nature"><img src="videos/nature/compilation.jpg" alt=""><i>3</i></a><a href="seance-4-salle-de-sport.html" aria-label="Séance 4 : Salle de sport"><img src="videos/compilation.jpg" alt=""><i>4</i></a><a href="seance-5-airfit.html" aria-label="Séance 5 : Séance AIRFIT"><img src="videos/airfit/compilation.jpg" alt=""><i>5</i></a><a href="seance-6-foret-chailluz.html" aria-label="Séance 6 : Forêt de Chailluz"><img src="videos/chailluz/compilation.jpg" alt=""><i>6</i></a></div>
 </div></section>
-<section style="padding-top:0"><div class="w"><div class="cards"><a class="card" href="seance-1-parc-micaud.html"><div class="top"><img src="videos/micaud/compilation.jpg" alt=""><b>1</b><span class="st2 ok">Vidéos en ligne</span></div>
+<section><div class="w">
+  <p class="k">Mode d’emploi</p>
+  <h2>Comment utiliser une séance</h2>
+  <div class="how">
+    <div><b><i>1</i>Choisis ta séance</b><p>Chaque fiche commence par le lieu, l’organisation et un sommaire de tous les ateliers.</p></div>
+    <div><b><i>2</i>Regarde la vidéo</b><p>Chaque atelier a sa démonstration, ses critères de réalisation et, quand il y en a, plusieurs versions.</p></div>
+    <div><b><i>3</i>Lance le chrono</b><p>Le chrono gère l’effort et la récupération, avec des bips à 3-2-1 et un compteur de répétitions.</p></div>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="w">
+  <p class="k">Les séances</p>
+  <h2>Choisis ta séance</h2>
+  <div class="cards"><a class="card" href="seance-1-parc-micaud.html"><div class="top"><img src="videos/micaud/compilation.jpg" alt="" loading="lazy"><b>1</b><em>11 vidéos</em></div>
 <div class="bd2"><div class="ty">Circuit training · plein air</div><h3>Parc Micaud</h3><p>Bancs, barrières et marches du parc, en circuit.</p>
-<div class="meta"><span>Parc Micaud, bord du Doubs</span><span>8 ateliers</span><span>55′</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-2-parcours-sante.html"><div class="top"><img src="videos/parcours/compilation.jpg" alt=""><b>2</b><span class="st2 ok">Vidéos en ligne</span></div>
+<div class="meta"><span>Parc Micaud, bord du Doubs</span><span>8 ateliers</span><span>55 min</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-2-parcours-sante.html"><div class="top"><img src="videos/parcours/compilation.jpg" alt="" loading="lazy"><b>2</b><em>22 vidéos</em></div>
 <div class="bd2"><div class="ty">Renforcement · plein air</div><h3>Parcours de santé</h3><p>11 agrès en bois en forêt, tout le corps.</p>
-<div class="meta"><span>Parcours de santé de Brégille</span><span>11 ateliers</span><span>2</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-3-nature-adaptee.html"><div class="top"><img src="videos/nature/compilation.jpg" alt=""><b>3</b><span class="st2 ok">Vidéos en ligne</span></div>
+<div class="meta"><span>Parcours de santé de Brégille</span><span>11 ateliers</span><span>75 min</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-3-nature-adaptee.html"><div class="top"><img src="videos/nature/compilation.jpg" alt="" loading="lazy"><b>3</b><em>10 vidéos</em></div>
 <div class="bd2"><div class="ty">Activité physique adaptée · forêt</div><h3>Séance nature</h3><p>Bâton, pierres et arbres : doux et sans impact.</p>
-<div class="meta"><span>Chemin de la Chaille</span><span>7 ateliers</span><span>Libre</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-4-salle-de-sport.html"><div class="top"><img src="videos/compilation.jpg" alt=""><b>4</b><span class="st2 ok">Vidéos en ligne</span></div>
+<div class="meta"><span>Chemin de la Chaille</span><span>7 ateliers</span><span>50 min</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-4-salle-de-sport.html"><div class="top"><img src="videos/compilation.jpg" alt="" loading="lazy"><b>4</b><em>8 vidéos</em></div>
 <div class="bd2"><div class="ty">Renforcement guidé · salle</div><h3>Salle de sport</h3><p>Machines guidées et gainage, en sécurité.</p>
-<div class="meta"><span>Salle de sport</span><span>8 ateliers</span><span>55′</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-5-airfit.html"><div class="top"><img src="videos/airfit/compilation.jpg" alt=""><b>5</b><span class="st2 ok">Vidéos en ligne</span></div>
+<div class="meta"><span>Salle de sport</span><span>8 ateliers</span><span>55 min</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-5-airfit.html"><div class="top"><img src="videos/airfit/compilation.jpg" alt="" loading="lazy"><b>5</b><em>11 vidéos</em></div>
 <div class="bd2"><div class="ty">Street workout · plein air</div><h3>Séance AIRFIT</h3><p>Agrès, plots, échelle et escalier.</p>
-<div class="meta"><span>Aire AIRFIT, Montrapon</span><span>8 ateliers</span><span>900</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-6-foret-chailluz.html"><div class="top"><img src="videos/chailluz/compilation.jpg" alt=""><b>6</b><span class="st2 ok">Vidéos en ligne</span></div>
+<div class="meta"><span>Aire AIRFIT, Montrapon</span><span>8 ateliers</span><span>40 min</span></div><div class="op">Ouvrir la séance →</div></div></a><a class="card" href="seance-6-foret-chailluz.html"><div class="top"><img src="videos/chailluz/compilation.jpg" alt="" loading="lazy"><b>6</b><em>33 vidéos</em></div>
 <div class="bd2"><div class="ty">Parcours Vita · plein air</div><h3>Forêt de Chailluz</h3><p>11 agrès en bois : tirages, sauts, franchissements.</p>
-<div class="meta"><span>Forêt de Chailluz</span><span>11 ateliers</span><span>3</span></div><div class="op">Ouvrir la séance →</div></div></a></div></div></section>
-<footer><div class="w">Dossier de séances · Activité physique adaptée · Besançon</div></footer>
+<div class="meta"><span>Forêt de Chailluz</span><span>11 ateliers</span><span>60 min</span></div><div class="op">Ouvrir la séance →</div></div></a></div>
+</div></section>
+<footer><div class="w">Dossier de séances · Activité physique · Besançon</div></footer>
 </body></html>

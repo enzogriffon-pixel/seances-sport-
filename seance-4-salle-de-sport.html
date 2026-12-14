@@ -185,6 +185,25 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
 .sec li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 46px;position:relative;font-size:15px}
 .sec li::before{content:"!";position:absolute;left:12px;top:12px;width:24px;height:24px;border-radius:7px;background:var(--d);color:#fff;font:900 14px/24px Archivo;text-align:center}
 @media(max-width:760px){#lieu .lg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(40px,6.4vw,78px)}
+.hero h1 span{font-size:.62em;margin-top:.12em}
+#sommaire{padding:44px 0 20px}
+.sm{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:22px}
+.sm a{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);transition:transform .15s,box-shadow .15s}
+.sm a:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0002}
+.sm .th{position:relative;aspect-ratio:4/3;background:var(--soft);overflow:hidden}
+.sm .th img{width:100%;height:100%;object-fit:cover;display:block}
+.sm .th i{position:absolute;left:8px;top:8px;font:900 15px Archivo;font-style:normal;background:var(--blue);color:#fff;border-radius:8px;min-width:30px;height:30px;display:grid;place-items:center;padding:0 6px}
+.sm .th.nv{display:grid;place-items:center;color:var(--mute);font-size:13px}
+.sm b{font:800 15px/1.2 Archivo;padding:10px 12px 2px}
+.sm span{font-size:12px;color:var(--mute);padding:0 12px 12px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.pn a{display:block;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.pn a:hover{background:var(--soft)}
+.pn span{display:block;font:800 12px Archivo;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.pn b{font:800 20px Archivo}
+.pn .nx{text-align:right;grid-column:2}
+#suite{padding:40px 0;background:var(--soft)}
 .vid .fr.wide{width:100%}.vid .fr.wide video{aspect-ratio:16/9}
 .at.warm{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
 .bd .mus .tg{background:var(--blue);color:#fff}
@@ -209,7 +228,7 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
 <header class="bar"><div class="w">
   <a class="back" href="index.html">← Séances</a>
   <div class="t">Salle <span>·</span> Renfo guidé</div>
-  <nav class="tl" id="tl" aria-label="Étapes de la séance"><a href="#echauffement"><i>É</i></a><a href="#a1"><i>1</i></a><a href="#a2"><i>2</i></a><a href="#a3"><i>3</i></a><a href="#a4"><i>4</i></a><a href="#a5"><i>5</i></a><a href="#a6"><i>6</i></a><a href="#a7"><i>7</i></a><a href="#a8"><i>8</i></a><a href="#calme"><i>RC</i></a></nav>
+  <nav class="tl" id="tl" aria-label="Étapes de la séance"><a href="#echauffement" title="Échauffement"><i>É</i></a><a href="#a1" title="Presse à cuisses horizontale"><i>1</i></a><a href="#a2" title="Tirage vertical"><i>2</i></a><a href="#a3" title="Développé épaules à la machine"><i>3</i></a><a href="#a4" title="Machine abducteurs"><i>4</i></a><a href="#a5" title="Tirage horizontal (rowing assis)"><i>5</i></a><a href="#a6" title="Écarté à la machine (pec deck)"><i>6</i></a><a href="#a7" title="Élévations latérales à la machine"><i>7</i></a><a href="#a8" title="Gainage planche"><i>8</i></a><a href="#calme" title="Retour au calme"><i>RC</i></a></nav>
 </div></header>
 <section class="hero"><div class="w">
   <div class="ht">
@@ -222,6 +241,7 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
   </div>
   <div class="hv" aria-hidden="true"><span class="lb">Les 8 ateliers en vidéo</span><div class="ph"><video src="videos/compilation.mp4" poster="videos/compilation.jpg" muted loop playsinline autoplay></video></div></div>
 </div></section>
+<section id="sommaire"><div class="w"><p class="k">Sommaire</p><h2>Les ateliers en un coup d’œil</h2><div class="sm"><a href="#a1"><div class="th"><img src="videos/IMG_5146.jpg" alt="" loading="lazy"><i>1</i></div><b>Presse à cuisses horizontale</b><span></span></a><a href="#a2"><div class="th"><img src="videos/IMG_5140.jpg" alt="" loading="lazy"><i>2</i></div><b>Tirage vertical</b><span></span></a><a href="#a3"><div class="th"><img src="videos/IMG_5148.jpg" alt="" loading="lazy"><i>3</i></div><b>Développé épaules à la machine</b><span></span></a><a href="#a4"><div class="th"><img src="videos/IMG_5145.jpg" alt="" loading="lazy"><i>4</i></div><b>Machine abducteurs</b><span></span></a><a href="#a5"><div class="th"><img src="videos/IMG_5138.jpg" alt="" loading="lazy"><i>5</i></div><b>Tirage horizontal (rowing assis)</b><span></span></a><a href="#a6"><div class="th"><img src="videos/IMG_5141.jpg" alt="" loading="lazy"><i>6</i></div><b>Écarté à la machine (pec deck)</b><span></span></a><a href="#a7"><div class="th"><img src="videos/IMG_5142.jpg" alt="" loading="lazy"><i>7</i></div><b>Élévations latérales à la machine</b><span></span></a><a href="#a8"><div class="th"><img src="videos/IMG_5149.jpg" alt="" loading="lazy"><i>8</i></div><b>Gainage planche</b><span></span></a></div></div></section>
 <section id="organisation"><div class="w">
   <p class="k">Organisation</p>
   <h2>55 minutes, trois temps</h2>
@@ -348,6 +368,7 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
   <p class="intro">2 minutes de marche lente pour faire redescendre le cœur, puis des étirements doux, sans à-coups, en soufflant longuement. On finit par un verre d’eau : l’occasion de parler hydratation avec le groupe (sodas, bière et jus de fruits ne remplacent pas l’eau).</p>
   <div class="st"><div><span>30 s par côté</span><b>Quadriceps</b><p>Debout, attrape ton pied derrière toi, genoux serrés, une main au mur.</p></div><div><span>30 s par côté</span><b>Ischio-jambiers</b><p>Assis au bord d’un banc, jambe tendue devant, penche le buste en avant.</p></div><div><span>30 s par côté</span><b>Pectoraux</b><p>Main contre un poteau, bras tendu, tourne doucement le buste à l’opposé.</p></div><div><span>30 s par côté</span><b>Dos</b><p>Bras tendus devant, mains jointes, arrondis le dos et pousse loin.</p></div><div><span>30 s par côté</span><b>Épaules</b><p>Bras tendu devant la poitrine, ramène-le avec l’autre bras.</p></div></div>
 </div></section>
+<section id="suite"><div class="w"><p class="k">Continuer</p><div class="pn"><a href="seance-3-nature-adaptee.html"><span>← Séance précédente</span><b>3. Séance nature</b></a><a class="nx" href="seance-5-airfit.html"><span>Séance suivante →</span><b>5. Séance AIRFIT</b></a></div></div></section>
 <footer><div class="w">Séance 4 · Salle de sport · ← → pour naviguer · Espace = lecture/pause · <a href="index.html" style="color:inherit">Toutes les séances</a></div></footer>
 <div class="chr" id="chr" role="dialog" aria-modal="true" aria-labelledby="cT">
   <div class="cp">

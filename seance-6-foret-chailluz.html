@@ -185,6 +185,25 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
 .sec li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 46px;position:relative;font-size:15px}
 .sec li::before{content:"!";position:absolute;left:12px;top:12px;width:24px;height:24px;border-radius:7px;background:var(--d);color:#fff;font:900 14px/24px Archivo;text-align:center}
 @media(max-width:760px){#lieu .lg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(40px,6.4vw,78px)}
+.hero h1 span{font-size:.62em;margin-top:.12em}
+#sommaire{padding:44px 0 20px}
+.sm{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:22px}
+.sm a{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);transition:transform .15s,box-shadow .15s}
+.sm a:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0002}
+.sm .th{position:relative;aspect-ratio:4/3;background:var(--soft);overflow:hidden}
+.sm .th img{width:100%;height:100%;object-fit:cover;display:block}
+.sm .th i{position:absolute;left:8px;top:8px;font:900 15px Archivo;font-style:normal;background:var(--blue);color:#fff;border-radius:8px;min-width:30px;height:30px;display:grid;place-items:center;padding:0 6px}
+.sm .th.nv{display:grid;place-items:center;color:var(--mute);font-size:13px}
+.sm b{font:800 15px/1.2 Archivo;padding:10px 12px 2px}
+.sm span{font-size:12px;color:var(--mute);padding:0 12px 12px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.pn a{display:block;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.pn a:hover{background:var(--soft)}
+.pn span{display:block;font:800 12px Archivo;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.pn b{font:800 20px Archivo}
+.pn .nx{text-align:right;grid-column:2}
+#suite{padding:40px 0;background:var(--soft)}
 .vid .fr.wide{width:100%}.vid .fr.wide video{aspect-ratio:16/9}
 .at.warm{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
 .bd .mus .tg{background:var(--blue);color:#fff}
@@ -209,7 +228,7 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
 <header class="bar"><div class="w">
   <a class="back" href="index.html">← Séances</a>
   <div class="t">Chailluz <span>·</span> Parcours Vita</div>
-  <nav class="tl" id="tl" aria-label="Étapes de la séance"><a href="#e1"><i>É1</i></a><a href="#e2"><i>É2</i></a><a href="#a1"><i>1</i></a><a href="#a2"><i>2</i></a><a href="#a3"><i>3</i></a><a href="#a4"><i>4</i></a><a href="#a5"><i>5</i></a><a href="#a6"><i>6</i></a><a href="#a7"><i>7</i></a><a href="#a8"><i>8</i></a><a href="#a9"><i>9</i></a><a href="#a10"><i>10</i></a><a href="#a11"><i>11</i></a><a href="#calme"><i>RC</i></a></nav>
+  <nav class="tl" id="tl" aria-label="Étapes de la séance"><a href="#e1" title="Échauffement 1"><i>É1</i></a><a href="#e2" title="Échauffement 2"><i>É2</i></a><a href="#a1" title="Espalier en bois"><i>1</i></a><a href="#a2" title="Barre fixe"><i>2</i></a><a href="#a3" title="Poteaux verticaux"><i>3</i></a><a href="#a4" title="Poutre basse"><i>4</i></a><a href="#a5" title="Échelle horizontale"><i>5</i></a><a href="#a6" title="Échelle de rythme au sol"><i>6</i></a><a href="#a7" title="Barres de tirage horizontales"><i>7</i></a><a href="#a8" title="Haies basses en bois"><i>8</i></a><a href="#a9" title="Poutre haute"><i>9</i></a><a href="#a10" title="Agrès à bras de levier"><i>10</i></a><a href="#a11" title="Poteaux bas"><i>11</i></a><a href="#calme" title="Retour au calme"><i>RC</i></a></nav>
 </div></header>
 <section class="hero"><div class="w">
   <div class="ht">
@@ -222,6 +241,7 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
   </div>
   <div class="hv" aria-hidden="true"><span class="lb">Les 11 ateliers en vidéo</span><div class="ph"><video src="videos/chailluz/compilation.mp4" poster="videos/chailluz/compilation.jpg" muted loop playsinline autoplay></video></div></div>
 </div></section>
+<section id="sommaire"><div class="w"><p class="k">Sommaire</p><h2>Les ateliers en un coup d’œil</h2><div class="sm"><a href="#a1"><div class="th"><img src="videos/chailluz/v1.jpg" alt="" loading="lazy"><i>1</i></div><b>Espalier en bois</b><span>3 séries · 10 à 15 rép. / 30 s de repos</span></a><a href="#a2"><div class="th"><img src="videos/chailluz/v4.jpg" alt="" loading="lazy"><i>2</i></div><b>Barre fixe</b><span>3 séries · 15 à 20 s (N1–2) ou tractions (N3) / 30 s de repos</span></a><a href="#a3"><div class="th"><img src="videos/chailluz/v7.jpg" alt="" loading="lazy"><i>3</i></div><b>Poteaux verticaux</b><span>3 séries · 10 à 15 rép. / 30 s de repos</span></a><a href="#a4"><div class="th"><img src="videos/chailluz/v10.jpg" alt="" loading="lazy"><i>4</i></div><b>Poutre basse</b><span>3 séries · 10 à 15 rép. ou 20 à 30 s / 30 s de repos</span></a><a href="#a5"><div class="th"><img src="videos/chailluz/v12.jpg" alt="" loading="lazy"><i>5</i></div><b>Échelle horizontale</b><span>3 séries · 10 à 15 rép. / 30 s de repos</span></a><a href="#a6"><div class="th"><img src="videos/chailluz/v14.jpg" alt="" loading="lazy"><i>6</i></div><b>Échelle de rythme au sol</b><span>3 séries · 10 à 15 rép. / 30 s de repos</span></a><a href="#a7"><div class="th"><img src="videos/chailluz/v17.jpg" alt="" loading="lazy"><i>7</i></div><b>Barres de tirage horizontales</b><span>3 séries · 10 à 15 rép. / 30 s de repos</span></a><a href="#a8"><div class="th"><img src="videos/chailluz/v20.jpg" alt="" loading="lazy"><i>8</i></div><b>Haies basses en bois</b><span>3 séries · 10 à 15 rép. / 30 s de repos</span></a><a href="#a9"><div class="th"><img src="videos/chailluz/v25.jpg" alt="" loading="lazy"><i>9</i></div><b>Poutre haute</b><span>3 séries · 10 à 15 rép. / 30 s de repos</span></a><a href="#a10"><div class="th"><img src="videos/chailluz/v28.jpg" alt="" loading="lazy"><i>10</i></div><b>Agrès à bras de levier</b><span>3 séries · 10 à 15 rép. / 30 s de repos</span></a><a href="#a11"><div class="th"><img src="videos/chailluz/v31.jpg" alt="" loading="lazy"><i>11</i></div><b>Poteaux bas</b><span>3 séries · 20 à 30 s / 30 s de repos</span></a><a href="#e1"><div class="th"><img src="videos/chailluz/../nature/echauffement_articulaire.jpg" alt="" loading="lazy"><i>É1</i></div><b>Échauffement articulaire</b><span>Durée · 2 min</span></a><a href="#e2"><div class="th"><img src="videos/chailluz/../nature/echauffement_cardio.jpg" alt="" loading="lazy"><i>É2</i></div><b>Échauffement cardio</b><span>Durée · 3 min</span></a></div></div></section>
 <section id="organisation"><div class="w">
   <p class="k">Organisation</p>
   <h2>60 minutes, trois temps</h2>
@@ -264,6 +284,7 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
   <p class="intro">Marche lentement et respire par le ventre. Après quelques étirements légers, chacun partage une réussite de la séance.</p>
   <div class="st"><div><span>3 min</span><b>Marche lente</b><p>On rejoint le point d’arrivée tranquillement.</p></div><div><span>5 respirations</span><b>Respiration ventrale</b><p>Mains sur le ventre, inspire en gonflant le ventre, souffle longuement.</p></div><div><span>30 s chacun</span><b>Étirements légers</b><p>Quadriceps, mollets, épaules : sans forcer.</p></div><div><span>Tour de cercle</span><b>Une réussite</b><p>Chacun partage une réussite de la séance avec le groupe.</p></div></div>
 </div></section>
+<section id="suite"><div class="w"><p class="k">Continuer</p><div class="pn"><a href="seance-5-airfit.html"><span>← Séance précédente</span><b>5. Séance AIRFIT</b></a><a class="nx" href="index.html"><span>Fin du dossier</span><b>Retour à l’accueil</b></a></div></div></section>
 <footer><div class="w">Séance 6 · Forêt de Chailluz · ← → pour naviguer · Espace = lecture/pause · <a href="index.html" style="color:inherit">Toutes les séances</a></div></footer>
 <div class="chr" id="chr" role="dialog" aria-modal="true" aria-labelledby="cT">
   <div class="cp">

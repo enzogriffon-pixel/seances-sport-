@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Séance 5 · AIRFIT</title>
-<meta name="claude:search" content="Fiche de séance de street workout en plein air : 8 ateliers sur agrès, plots et échelle de sol, chacun avec sa vidéo, ses critères et 3 niveaux. Chrono circulaire intégré. Style carnet de coach sobre.">
+<meta name="claude:search" content="Fiche de séance de street workout en plein air : 8 ateliers sur agrès, plots, bancs et butte, chacun avec sa vidéo et ses critères. Chrono circulaire intégré. Style carnet de coach sobre.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -185,6 +185,25 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
 .sec li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 46px;position:relative;font-size:15px}
 .sec li::before{content:"!";position:absolute;left:12px;top:12px;width:24px;height:24px;border-radius:7px;background:var(--d);color:#fff;font:900 14px/24px Archivo;text-align:center}
 @media(max-width:760px){#lieu .lg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(40px,6.4vw,78px)}
+.hero h1 span{font-size:.62em;margin-top:.12em}
+#sommaire{padding:44px 0 20px}
+.sm{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:22px}
+.sm a{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);transition:transform .15s,box-shadow .15s}
+.sm a:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0002}
+.sm .th{position:relative;aspect-ratio:4/3;background:var(--soft);overflow:hidden}
+.sm .th img{width:100%;height:100%;object-fit:cover;display:block}
+.sm .th i{position:absolute;left:8px;top:8px;font:900 15px Archivo;font-style:normal;background:var(--blue);color:#fff;border-radius:8px;min-width:30px;height:30px;display:grid;place-items:center;padding:0 6px}
+.sm .th.nv{display:grid;place-items:center;color:var(--mute);font-size:13px}
+.sm b{font:800 15px/1.2 Archivo;padding:10px 12px 2px}
+.sm span{font-size:12px;color:var(--mute);padding:0 12px 12px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.pn a{display:block;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.pn a:hover{background:var(--soft)}
+.pn span{display:block;font:800 12px Archivo;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.pn b{font:800 20px Archivo}
+.pn .nx{text-align:right;grid-column:2}
+#suite{padding:40px 0;background:var(--soft)}
 .vid .fr.wide{width:100%}.vid .fr.wide video{aspect-ratio:16/9}
 .at.warm{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
 .bd .mus .tg{background:var(--blue);color:#fff}
@@ -209,7 +228,7 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
 <header class="bar"><div class="w">
   <a class="back" href="index.html">← Séances</a>
   <div class="t">AIRFIT <span>·</span> Street workout</div>
-  <nav class="tl" id="tl" aria-label="Étapes de la séance"><a href="#e1"><i>É1</i></a><a href="#e2"><i>É2</i></a><a href="#a1"><i>1</i></a><a href="#a2"><i>2</i></a><a href="#a3"><i>3</i></a><a href="#a4"><i>4</i></a><a href="#a5"><i>5</i></a><a href="#a6"><i>6</i></a><a href="#a7"><i>7</i></a><a href="#a8"><i>8</i></a><a href="#calme"><i>RC</i></a></nav>
+  <nav class="tl" id="tl" aria-label="Étapes de la séance"><a href="#e1" title="Échauffement 1"><i>É1</i></a><a href="#e2" title="Échauffement 2"><i>É2</i></a><a href="#a1" title="Pompes sur plot"><i>1</i></a><a href="#a2" title="Jambes sur plot"><i>2</i></a><a href="#a3" title="Tirage incliné"><i>3</i></a><a href="#a4" title="Dips sur barres parallèles"><i>4</i></a><a href="#a5" title="Relevés de genoux sur banc"><i>5</i></a><a href="#a6" title="Relevés de jambes tendues sur banc"><i>6</i></a><a href="#a7" title="Gainage sur plot"><i>7</i></a><a href="#a8" title="Course et montée de côte"><i>8</i></a><a href="#calme" title="Retour au calme"><i>RC</i></a></nav>
 </div></header>
 <section class="hero"><div class="w">
   <div class="ht">
@@ -222,6 +241,7 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
   </div>
   <div class="hv" aria-hidden="true"><span class="lb">Les 8 ateliers en vidéo</span><div class="ph"><video src="videos/airfit/compilation.mp4" poster="videos/airfit/compilation.jpg" muted loop playsinline autoplay></video></div></div>
 </div></section>
+<section id="sommaire"><div class="w"><p class="k">Sommaire</p><h2>Les ateliers en un coup d’œil</h2><div class="sm"><a href="#a1"><div class="th"><img src="videos/airfit/E5.jpg" alt="" loading="lazy"><i>1</i></div><b>Pompes sur plot</b><span>AMRAP · 45 s / Repos 30 s</span></a><a href="#a2"><div class="th"><img src="videos/airfit/E6.jpg" alt="" loading="lazy"><i>2</i></div><b>Jambes sur plot</b><span>AMRAP · 40 s / Repos 30 s</span></a><a href="#a3"><div class="th"><img src="videos/airfit/E1.jpg" alt="" loading="lazy"><i>3</i></div><b>Tirage incliné</b><span>AMRAP · 40 s / Repos 30 s</span></a><a href="#a4"><div class="th"><img src="videos/airfit/E7.jpg" alt="" loading="lazy"><i>4</i></div><b>Dips sur barres parallèles</b><span>AMRAP · 30 s / Repos 40 s</span></a><a href="#a5"><div class="th"><img src="videos/airfit/E2.jpg" alt="" loading="lazy"><i>5</i></div><b>Relevés de genoux sur banc</b><span>AMRAP · 40 s / Repos 30 s</span></a><a href="#a6"><div class="th"><img src="videos/airfit/E3.jpg" alt="" loading="lazy"><i>6</i></div><b>Relevés de jambes tendues sur banc</b><span>Tempo lent · 40 s / Repos 30 s</span></a><a href="#a7"><div class="th"><img src="videos/airfit/E4.jpg" alt="" loading="lazy"><i>7</i></div><b>Gainage sur plot</b><span>Maintien · 30 s / Repos 30 s</span></a><a href="#a8"><div class="th"><img src="videos/airfit/E10.jpg" alt="" loading="lazy"><i>8</i></div><b>Course et montée de côte</b><span>AMRAP · 40 s / Repos 30 s</span></a><a href="#e1"><div class="th"><img src="videos/airfit/E8.jpg" alt="" loading="lazy"><i>É1</i></div><b>Échauffement articulaire</b><span>Durée · 2 min</span></a><a href="#e2"><div class="th"><img src="videos/airfit/E8.jpg" alt="" loading="lazy"><i>É2</i></div><b>Échauffement cardio</b><span>Durée · 3 min</span></a></div></div></section>
 <section id="organisation"><div class="w">
   <p class="k">Organisation</p>
   <h2>Une liaison courte, 8 ateliers</h2>
@@ -257,6 +277,7 @@ footer{background:#0d0f14;color:#9aa2b4;padding:26px 0;font-size:14px}
   <p class="intro">Marche relâchée pour faire redescendre le cœur, puis étirements doux. On finit en buvant de l’eau.</p>
   <div class="st"><div><span>30 s par côté</span><b>Quadriceps</b><p>Debout, attrape ton pied derrière toi, genoux serrés, une main en appui.</p></div><div><span>30 s par côté</span><b>Ischio-jambiers</b><p>Talon posé sur un banc ou une marche basse, jambe tendue, penche le buste en avant.</p></div><div><span>30 s par côté</span><b>Pectoraux</b><p>Main contre un poteau ou un arbre, bras tendu, tourne doucement le buste à l’opposé.</p></div><div><span>30 s par côté</span><b>Dos</b><p>Bras tendus devant, mains jointes, arrondis le dos et pousse loin.</p></div><div><span>30 s par côté</span><b>Épaules</b><p>Bras tendu devant la poitrine, ramène-le avec l’autre bras.</p></div></div>
 </div></section>
+<section id="suite"><div class="w"><p class="k">Continuer</p><div class="pn"><a href="seance-4-salle-de-sport.html"><span>← Séance précédente</span><b>4. Salle de sport</b></a><a class="nx" href="seance-6-foret-chailluz.html"><span>Séance suivante →</span><b>6. Forêt de Chailluz</b></a></div></div></section>
 <footer><div class="w">Séance 5 · AIRFIT · ← → pour naviguer · Espace = lecture/pause · <a href="index.html" style="color:inherit">Toutes les séances</a></div></footer>
 <div class="chr" id="chr" role="dialog" aria-modal="true" aria-labelledby="cT">
   <div class="cp">
